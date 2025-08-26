@@ -1,0 +1,8 @@
+/node_modules
+.env
+/out
+/certs
+/lightbox/node_modules
+/lightbox/dist
+sign.bat
+cert.ps1

@@ -1,0 +1,42 @@
+.gauge-container {
+    width: 100%;
+    max-width: 400px;
+    aspect-ratio: 2 / 1; /* Maintain a 2:1 aspect ratio for the semicircle */
+    margin-bottom: 2em;
+    position: relative;
+    background-color: #1a1a1a;
+    padding: 1em;
+    padding-bottom: 2em;
+    border-radius: 4px;
+}
+
+.gauge-container .guage-name{
+    font-size: 18px;
+    color: #f0f0f0;
+    text-align: center;
+}
+
+svg.guage {
+    display: block;
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+}
+
+.gauge-container svg.guage .gauge-arc {
+    stroke-linecap: round;
+}
+        
+.gauge-container svg.guage .gauge-hand {
+    transform-origin: 50% 100%;
+    transition: transform 0.1s ease-out; 
+}
+
+.gauge-container svg.guage text.labels{
+    font-size: 4px;
+    fill: #f0f0f0;
+}
+
+.gauge-container svg.guage text.labels.lg{
+    font-size: 8px;
+}

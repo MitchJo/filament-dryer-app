@@ -1,0 +1,30 @@
+.home-page{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: calc( 100vh - var(--nav-height));
+    transition: all 0.2s linear;
+    gap: 1em;
+}
+
+.component-group{
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+    align-items: stretch;
+    justify-content: center;
+    min-height: 465px;
+}
+
+.component-group .readings,
+.component-group .readings .settings{
+    display: flex;
+    gap: 1em;
+    justify-content: center;
+    align-items: end;
+}
+
+.component-group .readings .settings .inputs{
+    display: flex;
+    flex-direction: column;
+}
